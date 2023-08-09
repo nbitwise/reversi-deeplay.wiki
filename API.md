@@ -54,95 +54,138 @@
 
 ## PlayVsBot
 
-request
+***
+**Request**
+
+```json
 {
    "command": "playWithBot"
 }
+```
 
-response
+***
+**Response**
+
+```json
 {
    "status": "success"
 }
+```
 
-# ChooseColor
+## ChooseColor
 
-request
+***
+**Request**
+
+```json
 {
    "command": "chooseColor"
    "color": "black", "white"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "success" 
    "message": "Вы выбрали "color""
 }
+```
 
-# ChooseDifficulty
+## ChooseDifficulty
 
-request
+***
+**Request**
+
+```json
 {
    "command": "chooseDifficulty"
    "difficulty": "easy", "middle", "hard"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "success"
    "message: "Вы выбрали сложность "difficulty""
 }
+```
 
-# Game vs human
-## room creation
+## GameVsHuman
+### room creation
 
-request
+***
+**Request**
+
+```json
 {
    "command": "createRoom",
    "color": "black",
    "timeControl": "time"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "success",
    "roomId": "id"
 }
 
+```
 
-request
+***
+**Request**
+
+```json
 {
    "command": "createRoom",
    "color": "white",
    "timeControl": "None"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "success"
    "roomId": "id"
 }
+```
 
-request
+***
+**Request**
+
+```json
 {
    "command": "createRoom",
    "color": "random"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "success",
    "roomId": "id"
 }
+```
 
 ## Поиск подходящей комнаты
 
-request
+***
+**Request**
+
+```json
 {
    "command": "findRoom",
    "color": "black"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "success"
    "availableRooms": [
@@ -150,40 +193,56 @@ response
 		     	"timeControl": "None"
 		     ]
 }
+```
 
-request
+***
+**Request**
+
+```json
 {
    "command": "findroom",
    "color": "white"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "success",
    "roomId": "id"
 }
+```
 
+***
+**Request**
 
-request
+```json
 {
    "command": "findroom",
    "color": "random"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "success",
    "roomId": "id"
 }
+```
 
+***
+**Request**
 
-request
+```json
 {
    "command": "findroom",
    "color": "black"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "fail",
    "message": "No such room",
@@ -194,48 +253,70 @@ response
 			}
 		     ]
 }
+```
 
-request
+***
+**Request**
+
+```json
 {
    "command": "findroom",
    "roomId" : "id"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "success"
 }
+```
 
-request
+***
+**Request**
+
+```json
 {
    "command": "findroom",
    "roomId" : "id"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "fail",
    "message": "No such room"
 }
+```
 
 ##  disconnection from the game
 
-request
+***
+**Request**
+
+```json
 {
    "command": "disconnect",
    "roomId" : "id",
    "playerId" : "id"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "success"
 }
+```
 
 #  Game
 ##  Move in game
 
-request
+***
+**Request**
+
+```json
 {
    "command": "makeMove",
    "playerId" : "id",
@@ -243,61 +324,89 @@ request
    "row": "row",
    "col" : "col"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "success",
    "board": "board"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "fail",
    "message": "not your turn"
 }
+```
 
 # Game_over
 
 Предложить рематч
-request
+
+***
+**Request**
+
+```json
 {
    "command": "wantReMatch"
 }
+```
 
-response оппонент согласен/оппонент бот(согласен автоматически)
+**Response**
+```json
 {
    "status": "startNewGameVsBot", "startNewGameVsHuman"
 }
+```
 
-response оппонент отказался
+**Response**
+```json
 {
    "status": "success",
    "message": "другой игрок отказался от новой игры"
 }
+```
 
 Вам предложили рематч 
-response
+
+**Response**
+```json
 {
    "status": "DoYouWantReMatch"
    "message": "Вам предложили сыграть снова"
 }
+```
 
-request вы согласны
+***
+**Request**
+
+```json
 {
    "command": "wantReMatch"
 }
 
-response
+**Response**
+```json
 {
    "status" "startNewGameBot", "startNewGameHuman"
 }
+```
 
-request вы не согласны
+***
+**Request**
+
+```json
 {
    "command": "DontWantReMatch"
 }
+```
 
-response
+**Response**
+```json
 {
    "status" "mainMenu"
 }
+```
