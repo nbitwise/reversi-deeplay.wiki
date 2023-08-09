@@ -1,10 +1,12 @@
 # Registration
 
 request
+```json
 {
    "command": "registration",
    "nickname": "user"
 }
+```
 
 response
 {
