@@ -34,7 +34,7 @@ response
    "message": "No such nickname"
 }
 
-# Play_with_bot
+# PlayVsBot
 
 request
 {
