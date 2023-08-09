@@ -5,11 +5,13 @@ request
    "command": "registration",
    "nickname": "user"
 }
+
 response
 {
    "status": "success",
    "message": "You was successfully registered"
 }
+
 response
 {
    "status": "fail",
