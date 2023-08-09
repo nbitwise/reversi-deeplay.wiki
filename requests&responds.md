@@ -8,11 +8,15 @@
 }
 ```
 
-response
+***
+
+**Response**
+```json
 {
    "status": "success",
    "message": "You was successfully registered"
 }
+```
 
 response
 {
