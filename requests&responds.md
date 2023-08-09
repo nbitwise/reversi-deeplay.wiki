@@ -238,7 +238,7 @@ response
    "message": "not your turn"
 }
 
-#Game_over
+# Game_over
 
 Предложить рематч
 request
