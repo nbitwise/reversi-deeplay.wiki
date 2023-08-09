@@ -46,7 +46,7 @@ response
    "status": "success"
 }
 
-# Choose_color
+# ChooseColor
 
 request
 {
@@ -60,7 +60,7 @@ response
    "message": "Вы выбрали "color""
 }
 
-# Choose_Difficulty
+# ChooseDifficulty
 
 request
 {
