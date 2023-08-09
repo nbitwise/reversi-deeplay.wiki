@@ -1,14 +1,15 @@
 ### Registration
 
 **Request**
+
+***
+
 ```json
 {
    "command": "registration",
    "nickname": "user"
 }
 ```
-
-***
 
 **Response**
 ```json
@@ -18,7 +19,7 @@
 }
 ```
 
-***
+
 
 **Response**
 ```json
@@ -28,7 +29,6 @@
 }
 ```
 
-***
 
 # Authorization
 
