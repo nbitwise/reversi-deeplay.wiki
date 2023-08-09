@@ -17,13 +17,14 @@ response
    "message": "not unique username" , "incorrect username"
 }
 
-##Authorization
+# Authorization
 
 request
 {
    "command": "authorization",
    "nickname": "user"
 }
+
 response
 {
    "status": "success"
@@ -34,7 +35,7 @@ response
    "message": "No such nickname"
 }
 
-#Play_with_bot
+# Play_with_bot
 
 request
 {
@@ -46,7 +47,7 @@ response
    "status": "success"
 }
 
-#Choose_color
+# Choose_color
 
 request
 {
@@ -60,7 +61,7 @@ response
    "message": "Вы выбрали "color""
 }
 
-#Choose_Difficulty
+# Choose_Difficulty
 
 request
 {
@@ -74,8 +75,8 @@ response
    "message: "Вы выбрали сложность "difficulty""
 }
 
-#Game vs human
-##room creation
+# Game vs human
+## room creation
 
 request
 {
@@ -116,11 +117,11 @@ response
    "roomId": "id"
 }
 
-##поиск подходящей комнаты
+## Поиск подходящей комнаты
 
 request
 {
-   "command": "findroom",
+   "command": "findRoom",
    "color": "black"
 }
 
@@ -200,7 +201,7 @@ response
    "message": "No such room"
 }
 
-### disconnection from the game
+##  disconnection from the game
 
 request
 {
@@ -214,8 +215,8 @@ response
    "status": "success"
 }
 
-# Game
-## Move in game
+#  Game
+##  Move in game
 
 request
 {
