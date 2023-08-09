@@ -30,23 +30,31 @@
 
 # Authorization
 
-request
+***
+**Request**
+
+```json
 {
    "command": "authorization",
    "nickname": "user"
 }
+```
 
-response
+**Response**
+```json
 {
    "status": "success"
 }
+```
 
+```json
 {
    "status": "fail"
    "message": "No such nickname"
 }
+```
 
-# PlayVsBot
+## PlayVsBot
 
 request
 {
