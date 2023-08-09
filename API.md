@@ -1,4 +1,4 @@
-# Registration
+### Registration
 
 **Request**
 ```json
@@ -18,11 +18,17 @@
 }
 ```
 
-response
+***
+
+**Response**
+```json
 {
    "status": "fail",
    "message": "not unique username" , "incorrect username"
 }
+```
+
+***
 
 # Authorization
 
