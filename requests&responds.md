@@ -4,7 +4,7 @@ request
 {
    "command": "registration",
    "nickname": "user",
-{
+}
 
 response
 {
