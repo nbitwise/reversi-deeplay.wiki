@@ -1,6 +1,6 @@
 # Registration
 
-### Request
+*Request*
 ```json
 {
    "command": "registration",
