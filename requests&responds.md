@@ -3,8 +3,7 @@
 request
 {
    "command": "registration",
-   "nickname": "user",
-}
+   "nickname": "user"
 
 response
 {
