@@ -17,7 +17,7 @@ response
    "message": "not unique username" , "incorrect username"
 }
 
-# Authorization
+# # Authorization
 
 request
 {
