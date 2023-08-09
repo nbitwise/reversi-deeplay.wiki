@@ -1,8 +1,6 @@
 ### Registration
-
-**Request**
-
 ***
+**Request**
 
 ```json
 {
