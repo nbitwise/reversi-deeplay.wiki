@@ -533,5 +533,21 @@
    "message": "Данная комната удалена, обновите список"
 }
 ```
+## Отключение от комнаты
+***
+**Request**
+
+```json
+{
+   "command": "leaveRoom"
+}
+```
+
+**Response**
+```json
+{
+   "status": "success"
+}
+```
 
 
