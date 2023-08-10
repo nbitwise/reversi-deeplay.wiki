@@ -410,3 +410,47 @@
    "status" "mainMenu"
 }
 ```
+## Создать новую комнату
+***
+**Request**
+
+```json
+{
+   "command": "createRoom"
+}
+```
+
+**Response**
+```json
+{
+   "status": "success",
+"roomId": "id"
+}
+```
+
+## Подключение к комнате
+***
+**Request**
+
+```json
+{
+"command": "connectToRoom",
+"roomId": "id"
+}
+```
+
+**Response**
+```json
+{
+   "status": "success"
+}
+```
+**Response**
+```json
+{
+   "status": "fail"
+"message": "errorMessage"
+}
+```
+
+
