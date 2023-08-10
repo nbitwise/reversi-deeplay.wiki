@@ -430,6 +430,60 @@
 }
 ```
 
+## Посмотреть комнаты в игре
+
+***
+**Request**
+
+```json
+{
+   "command": "viewStartedGames"
+}
+```
+
+**Response**
+```json
+{
+   "status": "success",
+   "message": "Список комнат где идет игра"
+}
+```
+
+**Response**
+```json
+{
+   "status": "fail",
+   "message": "Нет комнат где идет игра"
+}
+```
+
+## Посмотреть за игрой других 
+
+***
+**Request**
+
+```json
+{
+   "command": "connectForView"
+}
+```
+
+**Response**
+```json
+{
+   "status": "success",
+}
+```
+
+**Response**
+```json
+{
+   "status": "fail",
+   "message": "Комната недоступна"
+}
+```
+
+
 ## Создать новую комнату
 ***
 **Request**
