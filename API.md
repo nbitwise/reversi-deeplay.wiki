@@ -391,7 +391,7 @@
 **Response**
 ```json
 {
-   "status" "startNewGameBot", "startNewGameHuman"
+   "status": "startNewGameBot", "startNewGameHuman"
 }
 ```
 
@@ -407,7 +407,7 @@
 **Response**
 ```json
 {
-   "status" "mainMenu"
+   "status": "mainMenu"
 }
 ```
 
@@ -444,7 +444,7 @@
 ```json
 {
    "status": "success",
-"roomId": "id"
+   "roomId": "id"
 }
 ```
 
@@ -454,8 +454,8 @@
 
 ```json
 {
-"command": "connectToRoom",
-"roomId": "id"
+   "command": "connectToRoom",
+   "roomId": "id"
 }
 ```
 
@@ -469,14 +469,14 @@
 ```json
 {
    "status": "fail"
-"message": "Данная комната уже занята, обновите список"
+   "message": "Данная комната уже занята, обновите список"
 }
 ```
 **Response**
 ```json
 {
    "status": "fail"
-"message": "Данная комната удалена, обновите список"
+   "message": "Данная комната удалена, обновите список"
 }
 ```
 
