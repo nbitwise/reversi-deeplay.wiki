@@ -410,6 +410,26 @@
    "status" "mainMenu"
 }
 ```
+
+## Посмотреть свободные комнаты
+
+***
+**Request**
+
+```json
+{
+   "command": "viewAvailableRooms"
+}
+```
+
+**Response**
+```json
+{
+   "status": "success",
+   "message": "Список ID свободных комнат"
+}
+```
+
 ## Создать новую комнату
 ***
 **Request**
