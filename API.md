@@ -469,7 +469,14 @@
 ```json
 {
    "status": "fail"
-"message": "errorMessage"
+"message": "Данная комната уже занята, обновите список"
+}
+```
+**Response**
+```json
+{
+   "status": "fail"
+"message": "Данная комната удалена, обновите список"
 }
 ```
 
