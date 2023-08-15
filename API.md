@@ -25,7 +25,6 @@
 }
 ```
 
-
 ## Authorization
 
 ***
@@ -72,7 +71,25 @@
 }
 ```
 
-#  Game
+## PlayVsHuman
+
+***
+**Request**
+
+```json
+{
+   "command": "playWithHuman"
+}
+```
+
+***
+**Response**
+
+```json
+{
+   "status": "success"
+}
+```
 ##  Move in game
 
 ***
