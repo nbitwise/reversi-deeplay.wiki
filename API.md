@@ -72,27 +72,6 @@
 }
 ```
 
-## GameVsHuman
-### room creation
-
-***
-**Request**
-
-```json
-{
-   "command": "createRoom",
-}
-```
-
-**Response**
-```json
-{
-   "status": "success",
-   "roomId": "id"
-}
-
-```
-
 #  Game
 ##  Move in game
 
