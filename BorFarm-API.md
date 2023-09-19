@@ -1,26 +1,29 @@
-Request
+# REGISTRATION
+
+## Request
 
 {
    "command": "REGISTRATION_BOT_FARM",
    "nickname": "botName"
 }
 
-Response
+## Response
 
 {
    "status": "success",
    "message": "you was connected to bot *botName*"
 }
 
+# GET MOVE
 
-Request
+## Request
 
 {
    "command": "WHERE_I_CAN_GO_REQUEST",
    "nickname": "botName"
 }
 
-Response
+## Response
 
 {
    "status": "success",
@@ -28,7 +31,7 @@ Response
    "move": "move"
 }
 
-Response
+## Response
 
 {
    "status": "success",
