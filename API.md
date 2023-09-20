@@ -171,8 +171,7 @@
 ```json
 {
    "status": "fail"
-   "message": ""Room with ID " + roomId + " not found", 
-              "Room with ID " + roomId + " is already occupied""
+   "message": "Room with ID  + roomId +  not found", "Room with ID  + roomId +  is already occupied"
 }
 ```
 
