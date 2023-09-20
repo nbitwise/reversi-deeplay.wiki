@@ -172,8 +172,7 @@
 {
    "status": "fail"
    "message": "Room with ID " + roomId + " not found", 
-              "Room with ID " + roomId + " is already occupied",
-              "you are not logged in"
+              "Room with ID " + roomId + " is already occupied"
 }
 ```
 
