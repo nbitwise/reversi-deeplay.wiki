@@ -4,7 +4,7 @@
 
 ```json
 {
-   "command": "registration",
+   "command": "REGISTRATION",
    "nickname": "user"
 }
 ```
@@ -21,7 +21,7 @@
 ```json
 {
    "status": "fail",
-   "message": "not unique username" , "incorrect username"
+   "message": "user with this nickname already registrated" , "incorrect username"
 }
 ```
 
@@ -32,7 +32,7 @@
 
 ```json
 {
-   "command": "authorization",
+   "command": "AUTHORIZATION",
    "nickname": "user"
 }
 ```
@@ -41,65 +41,25 @@
 ```json
 {
    "status": "success"
+   "message": "You have successfully logged in"
 }
 ```
 
 ```json
 {
    "status": "fail"
-   "message": "No such nickname"
+   "message": "You are already logged in" "You are not registered"
 }
 ```
 
-## PlayVsBot
+##  Make move
 
 ***
 **Request**
 
 ```json
 {
-   "command": "playWithBot"
-}
-```
-
-***
-**Response**
-
-```json
-{
-   "status": "success"
-}
-```
-
-## PlayVsHuman
-
-***
-**Request**
-
-```json
-{
-   "command": "playWithHuman"
-}
-```
-
-***
-**Response**
-
-```json
-{
-   "status": "success"
-}
-```
-##  Move in game
-
-***
-**Request**
-
-```json
-{
-   "command": "makeMove",
-   "playerId" : "id",
-   "roomId" : "id",
+   "command": "MAKEMOVE"
    "row": "row",
    "col" : "col"
 }
@@ -109,7 +69,16 @@
 ```json
 {
    "status": "success",
-   "board": "board"
+   "board": "board",
+   "availidleMoves": "availibleMoves"
+}
+```
+
+**Response**
+```json
+{
+   "status": "success",
+   "message": "gameOverMessage"
 }
 ```
 
@@ -117,27 +86,18 @@
 ```json
 {
    "status": "fail",
-   "message": "not your turn"
+   "message": "not your turn", "wrong move"
 }
 ```
 
-## Game_over
-
-Предложить рематч
+## Start game
 
 ***
 **Request**
 
 ```json
 {
-   "command": "wantReMatch"
-}
-```
-
-**Response**
-```json
-{
-   "status": "startNewGameVsBot", "startNewGameVsHuman"
+   "command": "STARTGAME"
 }
 ```
 
@@ -145,59 +105,19 @@
 ```json
 {
    "status": "success",
-   "message": "другой игрок отказался от новой игры"
+   "message": "game started",
+   "color": "color"
 }
 ```
 
-Вам предложили рематч 
-
-**Response**
-```json
-{
-   "status": "DoYouWantReMatch"
-   "message": "Вам предложили сыграть снова"
-}
-```
+## Surrender
 
 ***
 **Request**
 
 ```json
 {
-   "command": "wantReMatch"
-}
-
-**Response**
-```json
-{
-   "status": "startNewGameBot", "startNewGameHuman"
-}
-```
-
-***
-**Request**
-
-```json
-{
-   "command": "DontWantReMatch"
-}
-```
-
-**Response**
-```json
-{
-   "status": "mainMenu"
-}
-```
-
-## Посмотреть свободные комнаты
-
-***
-**Request**
-
-```json
-{
-   "command": "viewAvailableRooms"
+   "command": "Surrender"
 }
 ```
 
@@ -205,18 +125,17 @@
 ```json
 {
    "status": "success",
-   "message": "Список ID свободных комнат"
+   "message": "Surrender string"
 }
 ```
 
-## Посмотреть комнаты в игре
-
+## Create new room
 ***
 **Request**
 
 ```json
 {
-   "command": "viewStartedGames"
+   "command": "CREATEROOM"
 }
 ```
 
@@ -224,71 +143,18 @@
 ```json
 {
    "status": "success",
-   "message": "Список комнат где идет игра"
+   "roomId": "id",
+   "message": "Room was successfully registered"
 }
 ```
 
-**Response**
-```json
-{
-   "status": "fail",
-   "message": "Нет комнат где идет игра"
-}
-```
-
-## Посмотреть за игрой других 
-
+## Connet to room
 ***
 **Request**
 
 ```json
 {
-   "command": "connectForView"
-}
-```
-
-**Response**
-```json
-{
-   "status": "success",
-}
-```
-
-**Response**
-```json
-{
-   "status": "fail",
-   "message": "Комната недоступна"
-}
-```
-
-
-## Создать новую комнату
-***
-**Request**
-
-```json
-{
-   "command": "createRoom"
-   "roomname": "name"
-}
-```
-
-**Response**
-```json
-{
-   "status": "success",
-   "roomId": "id"
-}
-```
-
-## Подключение к комнате
-***
-**Request**
-
-```json
-{
-   "command": "connectToRoom",
+   "command": "CONNECTTOROOM",
    "roomId": "id"
 }
 ```
@@ -296,7 +162,8 @@
 **Response**
 ```json
 {
-   "status": "success"
+   "status": "success",
+   "message": "Connected to room as BlackPlayer", "White player connected", "Connected to room as WhitePlayer"
 }
 ```
 
@@ -304,32 +171,25 @@
 ```json
 {
    "status": "fail"
-   "message": "Данная комната уже занята, обновите список"
+   "message": "Room with ID " + roomId + " not found", "Room with ID " + roomId + " is already occupied","you are not logged in"
 }
 ```
 
-**Response**
-```json
-{
-   "status": "fail"
-   "message": "Данной комнаты не существует, обновите список"
-}
-```
-
-## Отключение от комнаты
+## Leave room
 ***
 **Request**
 
 ```json
 {
-   "command": "leaveRoom"
+   "command": "LEAVEROOM"
 }
 ```
 
 **Response**
 ```json
 {
-   "status": "success"
+   "status": "success",
+   "message": "you successfully get out"
 }
 ```
 
